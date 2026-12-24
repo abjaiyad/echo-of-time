@@ -1,4 +1,4 @@
-const Lab=require('./dist/engine.js'),ok=require('node:assert/strict');
+const Lab=require('./engine.js'),ok=require('node:assert/strict');
 function solve(i,map=Lab.levels[i]){
  const l=new Lab(i,map),step=(dx=0,dy=0)=>{l.step(dx,dy);ok(!l.dead&&l.t<1800,[map.name,l.t,l.reason,l.p.x,l.p.y].join(' '))};
  function until(t){while(l.t<t&&!l.win)step()}
