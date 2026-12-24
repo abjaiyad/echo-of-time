@@ -1,6 +1,6 @@
 // Deterministic integration checks. Stub only browser surfaces, never Lab, controls or scoring.
 const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
-const files=['engine','game','edition','phase'].map(s=>fs.readFileSync('dist/'+s+'.js','utf8')).join('\n');
+const files=['engine','game','edition','phase'].map(s=>fs.readFileSync(''+s+'.js','utf8')).join('\n');
 function sandbox(input,deny=false){
  const noop=()=>{},el={},clips=[];
  const get=id=>el[id]??={id,hidden:false,style:{},firstChild:{style:{}},classList:{add:noop,remove:noop,toggle:noop},
