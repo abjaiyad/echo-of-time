@@ -1,12 +1,12 @@
 // Run the real result and persistence functions against solved level states.
 // This checks record accounting independently of rendering and browser input.
-const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict'),Lab=require('./dist/engine.js');
+const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict'),Lab=require('./engine.js');
 const store={},el={},noop=()=>{};
 let ui={performance,clip:()=>({pause:noop,play:async()=>{}}),clear:noop,music:{pause:noop},Lab,levels:Lab.levels,matchMedia:()=>({matches:false}),document:{body:{classList:{toggle:noop}}},location:{search:''},URLSearchParams,
  Audio:class{pause(){}play(){return Promise.resolve()}},enabled:true,frame:noop,requestAnimationFrame:noop,modal:noop,$:id=>el[id]??={classList:{add:noop,remove:noop},addEventListener:noop},
  localStorage:{getItem:k=>store[k],setItem:(k,v)=>store[k]=v},assert,ok:assert};
 vm.createContext(ui);
-const code=fs.readFileSync('dist/edition.js','utf8')+'\n'+fs.readFileSync('dist/phase.js','utf8'),routes=fs.readFileSync('challenge.cjs','utf8');
+const code=fs.readFileSync('edition.js','utf8')+'\n'+fs.readFileSync('phase.js','utf8'),routes=fs.readFileSync('challenge.cjs','utf8');
 const solve=routes.slice(routes.indexOf('function solve'),routes.indexOf('for(let i=1;i<8')).replace('return [map.name,l.created,l.ticks/60]','return l');
 vm.runInContext(code+'\n'+solve+`
 let lab=new Lab(),playing=true;
