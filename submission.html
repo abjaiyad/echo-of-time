@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECHO OF TIME — Competition Edition v1.0</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#060f20;color:#d7e7fa;font:17px/1.55 system-ui;max-width:900px;padding:24px}header{background:linear-gradient(90deg,#060f20 5%,#060f20c9 43%,transparent),url(portal.webp) center/cover;padding:38px 16px;min-height:245px}h1{font-size:clamp(32px,6vw,62px);line-height:1.1;margin:16px 0;color:white;letter-spacing:-.04em}h2{margin-top:2em;color:#76f5ff}b,summary{color:white}a{color:#6cfcff}small{font: bold 13px monospace;letter-spacing:2px;color:#ffc563}details{padding:14px;border-top:1px solid #34506a;background:#0e1b31}summary{cursor:pointer;font-weight:bold}li{margin:12px 0}details p{max-width:68ch}span{display:block;color:#ffda87;font:14px monospace;margin-top:6px}nav{display:flex;gap:18px;flex-wrap:wrap;padding:16px 0}article{border-left:3px solid #be8dff;padding-left:18px} @media print{body,header,details{background:white;color:black}h1,h2,summary,small,b,a,span{color:black}details>p{display:block!important}}
+
+@media print{header{min-height:0;padding:0}nav{display:none}h1{font-size:30px}h2{margin-top:16px;font-size:20px}body{font-size:12px;line-height:1.4}li{margin:6px 0}h2,h3{break-after:avoid}li,article{break-inside:avoid}}
+@media(max-width:540px){body{padding:14px;font-size:16px}header{min-height:190px}a{overflow-wrap:anywhere}}a{text-underline-offset:4px}nav a{font-size:15px}
+</style>
+<header><small>CHRONOS LABS / 2187</small><h1>ECHO OF TIME</h1>Competition Edition v1.0<br>Every failure creates an ally.</header>
+<nav><a href="index.html">Play now</a><a href="#demo">45-second demo</a><a href="#report">QA report</a><a href="playtest.html#routes">Solution guide</a></nav>
+<h2>One-line pitch</h2>
+<article>You have thirty seconds to save a collapsing laboratory, and the only people who can help are the versions of you who already failed.</article>
+<h2>Short description</h2>
+<p>In 2187, you wake in Chronos Labs with no memory of the experiment that broke time. A door opens when you stand on a switch. Step off, and it closes. Rewind, watch your past self take your place, and walk through together. Across eight chambers, ORION helps you uncover who started the experiment and why one last second matters.</p>
+<h2>The signature moment</h2>
+<p>Rewind whenever you want. An Echo repeats your route and switch contacts, then holds your last position if you survived. Up to five past selves can cooperate. Anchor a door across loops, freeze one Echo while the others move, or stagger your footsteps to avoid a paradox. The run that taught you what went wrong can become part of the solution.</p>
+<h2>Reasons to return</h2>
+<p>Recover eight memories, earn up to 24 stars and unlock seven achievements. Improve your best time or solve a chamber with fewer Echoes. Race the full campaign or send a friend a daily seed and compare results. Records stay in the browser.</p>
+<h2>Controls</h2>
+<p><b>Desktop</b> — WASD or arrows move. R rewinds, Z undoes the newest Echo and T restarts the chamber. E uses a device, Q selects an Echo, H opens hints and Esc pauses or resumes. Click the timeline to inspect paths.</p>
+<p><b>Mobile</b> — Drag the stick to move. Tap Rewind, Undo or Restart. Use the contextual Anchor, Freeze or Release button at a device. Tap the numbered ↻ button to select an Echo. Tap ? for hints or the bar for the pause map.</p>
+
+<h2 id="demo">45-second gameplay demonstration</h2>
+<p>Keep the opening rewind in one continuous shot. Prepare the later chambers in advance using Chambers. Leave the game audio audible under the voice-over.</p>
+<ol>
+<li><b>0–4 s</b> — Show the title and press Play. “Thirty seconds. One way out. And nobody here but me.”</li>
+<li><b>4–14 s</b> — Step onto A, rewind and run right. Frame the Echo holding A and the green exit. “I thought I had to be in two places at once. Then I realized I could be.”</li>
+<li><b>14–21 s</b> — Cut from the armed gold socket to the linked gate. Let the player cross just behind an Echo. “Some things survive a reset. Some moments are dangerous to share.”</li>
+<li><b>21–28 s</b> — Freeze the Echo on A. Cut to the timeline and scrub the paths. “I can borrow eight seconds from one version of myself.”</li>
+<li><b>28–34 s</b> — Show four allies holding A through D. Step onto E and catch the pulse. “Now every attempt has a part to play.”</li>
+<li><b>34–43 s</b> — Cut to the reactor with five seconds left. Freeze the correct Echo, reach C, then let the restoration and final line play without narration.</li>
+<li><b>43–45 s</b> — Hold a title card with the public URL. “Every failure creates an ally.”</li>
+</ol>
+<h2>Final changelog</h2>
+<ul><li>Added a direct Play opening, animated reactor lighting, contextual first-loop prompts and the first ally’s arrival cue.</li>
+<li>Shortened rewind to 0.62 seconds, or 0.22 with reduced motion. Added a route trace, active switch checkmarks, gate motion, warning stripes and terminal links.</li>
+<li>Refined the timeline, small-screen pause controls, records, result sharing and separate audio settings. Preserved the Phase 2 save key and validated stored values.</li>
+<li>Added a skippable restoration sequence and run totals. Timelines count starts, rewinds and undo resets. Echoes count recordings created, including any later removed. Completion time uses active simulation including restarts, excluding menus and rewind animations.</li></ul>
+<h2 id="report">Final QA report</h2>
+<article><b>All eight levels completed in one automated Chrome speedrun.</b> The results screen showed 130.05 seconds, 24 timelines, 16 Echoes, 8/8 chambers, 20/24 stars and 4/8 memories. This is a test run, not a player ranking.</article>
+<h3>Automated checks</h3>
+<ul><li>Fixed-step solutions cleared all eight levels. Verified 1,800 ticks per loop, wall collision, contact replay, early holds, destroyed Echo removal, five-Echo limit, undo, both anchor gates, paradox warnings and reset, freeze and release, pulses and final victory.</li>
+<li>Checked 366 sample seeds for repeatability and all 32 selector combinations. The four daily templates yield 20 distinct solved layouts.</li>
+<li>Tested controller timing at simulated 30, 60, 90, 120 and 144 Hz. Tested simulated touch pointer handlers, mute and volume dispatch, direct finale entry, sequence skip, score aggregation, legacy records, corrupted data and blocked storage. All ten MP3 files decoded successfully.</li>
+<li>Chrome input automation covered onboarding, keyboard play, eight chamber wins in speedrun mode, daily launch, copy confirmations, timeline scrubbing, hints, undo, restart, settings and reload persistence. Rechecked Awakening and the responsive interface after the final label and layout adjustments.</li></ul>
+<h3>Visual and interaction review</h3>
+<p>Reviewed screenshots of the first Echo, restoration, result totals and phone-sized layouts. Moved with pointer input in a 390 × 844 frame. Checked 844 × 390 landscape and a resize to 760 × 360 during rewind. The game paused on focus loss and resumed with the Echo intact. No independent human usability study was performed.</p>
+<h3>Known limitations</h3>
+<p>Physical multitouch, iOS Safari, Firefox, private browsing, fullscreen transitions, long-session memory use and low-end phone performance were not verified in this round. Input simulation does not measure device frame rate. Audio was checked by file decoding and control tests, without listening on physical output devices. Browser permissions can affect playback or clipboard access. Records are local and may disappear when site data is cleared. Daily seeds can repeat layouts.</p>
+<nav><a href="index.html">Play the game</a></nav></html>

@@ -1,1 +1,25 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><title>ECHO OF TIME — Competition Edition v1.0</title><script>location.replace("./dist/index.html"+location.search+location.hash)</script><a href="./dist/index.html">Play ECHO OF TIME</a></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ECHO OF TIME — Competition Edition v1.0</title><link rel="preload" as="image" href="portal.webp"><link rel="stylesheet" href="style.css?v=100"></head><body>
+<section id="home">
+<div id="art"><div id="corona"></div></div><canvas id="dust"></canvas>
+<header><svg viewBox="0 0 44 44" width="40" stroke="currentColor" fill="none" stroke-width="3"><path d="M4 4H40L10 39H34L4 4 M5 13L12 21M39 13L32 21M16 11H28"/></svg>CHRONOS LABS</header>
+<main>
+<h1 aria-label="Echo of Time"><svg viewBox="0 0 460 161" fill="currentColor" aria-hidden="true">
+<path d="M0 0H105L92 15H0ZM0 34H87V49H21V68H105L92 83H0ZM140 0H217L204 15H148Q136 15 136 27V56Q136 68 148 68H217L204 83H140Q115 83 115 59V24Q115 0 140 0M232 0H253V33H315V0H336V83H315V49H253V83H232Z"/>
+<rect x="362" y="8" width="88" height="67" rx="20" stroke="currentColor" stroke-width="16" fill="none"/>
+<g fill="#65f6ff"><rect x="6" y="112" width="51" height="42" rx="12" stroke="#65f6ff" stroke-width="11" fill="none"/>
+<path d="M75 106H134L125 117H75ZM75 129H125V140H89V160H75ZM161 106H237L227 117H203V160H189V117H161ZM248 106H263V160H248ZM281 160V106H297L322 135L347 106H363V160H348V124L322 154L295 124V160ZM380 106H460L450 117H380ZM380 128H446V138H395V149H460L451 160H380Z"/></g></svg></h1>
+<p>Every failure creates an ally.</p>
+<button class="primary" id="begin"><svg width="19" height="20" viewBox="0 0 20 20"><path d="M3 1V19L19 10Z" fill="currentColor"/></svg>Play</button>
+<button id="help"><svg viewBox="0 0 24 18" width="22"><path d="M1 2H23V16H1ZM4 6H6M8 6H10M12 6H14M16 6H20M4 9H7M9 9H11M13 9H15M17 9H20M7 12H17"/></svg>How to play</button>
+</main>
+<div class="modes"><button id="chapters">Chambers</button><button id="daily">Daily</button><button id="prefs">Settings</button></div>
+<footer><i></i> COMPETITION EDITION v1.0 <b></b> <span>CHRONOS &nbsp; // &nbsp; 2187</span></footer>
+</section>
+<section id="game" hidden><div id="hud"><strong id="level"></strong><div id="clock"></div><span id="count"></span></div>
+<div id="board"><canvas id="world" width="1440" height="810"></canvas><div id="ally" role="status" hidden></div><div id="flash" hidden></div></div>
+<button id="skip" hidden>Skip sequence ›</button><button id="timeline" aria-label="Pause and inspect timeline"><canvas id="ribbon" width="1200" height="56"></canvas></button>
+<div id="hint" role="status"></div>
+<div id="actions"><div id="stick"><div></div></div><button id="use" hidden>Use</button><button id="pick" aria-label="Select next Echo" hidden>Echo</button><button class="primary" id="reset">Rewind <kbd>R</kbd></button><button id="undo">Undo <kbd>Z</kbd></button><button id="restart">Restart <kbd>T</kbd></button><button id="assist" aria-label="Hints">?</button></div></section>
+<nav><button id="pause" hidden aria-label="Pause"><svg><path d="M8 4V20M16 4V20" stroke-width="4"/></svg></button><button id="sound" aria-label="Toggle audio" aria-pressed="false"><svg><path d="M3 9H7L12 5V19L7 15H3Z"/><path id="waves" d="M15 8Q19 12 15 16M18 5Q25 12 18 19"/></svg></button><button id="full" aria-label="Toggle fullscreen"><svg><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button></nav>
+<dialog id="panel"><small id="label"></small><h2 id="heading"></h2><div id="copy"></div><button id="confirm" class="primary"></button><button id="back">Title screen</button></dialog>
+<script src="engine.js?v=100"></script><script src="game.js?v=100"></script><script src="edition.js?v=100"></script><script src="phase.js?v=100"></script></body></html>
