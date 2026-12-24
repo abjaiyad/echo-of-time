@@ -2,38 +2,38 @@
 
 > Every failure creates an ally.
 
-A sci-fi browser puzzle adventure where 30-second time loops turn previous attempts into Echoes that cooperate with the player.
+[Play the live game](https://echo-of-time-731.abjaiyad.chatgpt.site/)
 
-**[Play the live game](https://echo-of-time-731.abjaiyad.chatgpt.site/)**
+A sci-fi puzzle adventure featuring eight campaign chambers, deterministic Echo replay, Time Anchors, Temporal Paradox zones, Echo Freeze, daily challenges and speedruns. Submitted to the Astra 6.3 Game Builders Challenge. Developed through iterative AI-assisted programming, creative direction and manual gameplay testing.
 
-Submitted to the Astra 6.3 Game Builders Challenge.
 
-## Features
+Open dist/index.html in a modern browser or serve the dist folder as static files. No build, external dependencies or API keys. Use an HTTP origin for shareable links and consistent storage.
 
-- Eight campaign chambers and deterministic Echo replay
-- Time Anchors, Temporal Paradox zones and Echo Freeze
-- Daily seeded challenges, speedruns, stars and personal records
-- Keyboard and touchscreen controls
-- Local progress storage
+- dist/engine.js defines the 60 Hz simulator, maps and seeded selector.
+- dist/game.js controls input, rendering and time stepping.
+- dist/phase.js handles campaign devices, UI, audio and local progress.
+- dist/edition.js handles run accounting, settings validation and visual sequences.
+- dist/submission.html contains the pitch, demo script, changelog and test report.
+- dist/playtest.html contains the solution guide.
 
-## Technology
+Run node test.cjs, node challenge.cjs, node records.cjs and node release.cjs from the project root with Node 24. Open layout-check.html at the project root for responsive checks. The game runs without Node.
 
-HTML, CSS and JavaScript; a 60 Hz simulation, browser rendering and local storage. No backend, API keys or npm dependencies are required by the standalone export.
+## Run locally
 
-## Source and local setup
-
-The complete source export is pending upload. Once present, run from the repository root:
+Open dist/index.html directly, or run the following command from the repository root if Python 3 is installed.
 
 ```sh
 python -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
-Visit http://127.0.0.1:8000/.
+Visit http://127.0.0.1:8000/ and stop the server with Ctrl+C. A hosted URL is needed to share challenge links with other devices. Browser storage is scoped to the origin. A new host starts with its own records.
 
-## Testing
+## GitHub
 
-The export includes `test.cjs`, `challenge.cjs`, `records.cjs` and `release.cjs`, runnable with Node.js 24. The developer reported 27 successful manual gameplay checks during development.
+Extract the archive and add the contents of this directory to a repository. Keep dist tracked. The root index.html forwards to the bundled game and preserves challenge seeds. For static hosting, serve the repository root or dist. The game requires no npm packages, backend, account, or keys. Node is only used by the optional regression scripts.
 
-## Development and credits
+This standalone export excludes deployment settings, historical backups, Git history, and browser data. All runtime code and media are unchanged from Competition Edition v1.0.
 
-Created by Amad Bin Jaiyad through iterative AI-assisted development with ChatGPT, creative direction, gameplay testing and deployment. Competition results are pending. No open-source license has been selected; asset redistribution rights should be confirmed before reuse.
+## Credits and licensing
+
+Created by Amad Bin Jaiyad with AI-assisted development using ChatGPT. No open-source license has been selected. Confirm asset redistribution rights before reuse.
