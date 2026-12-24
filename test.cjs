@@ -1,4 +1,4 @@
-const Lab=require('./dist/engine.js'),assert=require('node:assert/strict');
+const Lab=require('./engine.js'),assert=require('node:assert/strict');
 let l;
 function move(x,y,n){for(let i=0;i<n;i++)l.step(x,y)}
 const wait=n=>move(0,0,n),right=n=>move(1,0,n);
